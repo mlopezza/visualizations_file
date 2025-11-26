@@ -1,0 +1,17 @@
+﻿Factors;Factors;With drug interaction;Without drug interaction
+Elderly;yes;77;132
+Elderly;No;20;30
+Duration of hospitalization;yes;40;49
+No duration of hospitalization;n;57;113
+Polypharmacy;;87;105
+No polypharmacy;;10;57
+Multiple comorbidities;;96;131
+No multiple comorbidities;;1;31
+Cardiovascular disease;;41;36
+No cardiovascular disease;;56;126
+Diabetes mellitus;;52;64
+No diabetes mellitus;;45;98
+Hypertension;;89;88
+No hypertension;;8;74
+Renal impairment;;21;26
+No renal impairment;;76;136

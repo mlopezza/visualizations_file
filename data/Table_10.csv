@@ -1,0 +1,33 @@
+﻿features;factors;drug_int;population
+Elderly;yes;yes;77
+Elderly;yes;no;132
+Elderly;no;yes;20
+Elderly;no;no;30
+Duration of hospitalization;yes;yes;40
+Duration of hospitalization;yes;no;49
+Duration of hospitalization;no;yes;57
+Duration of hospitalization;no;no;113
+Polypharmacy;yes;yes;87
+Polypharmacy;yes;no;105
+Polypharmacy;no;yes;10
+Polypharmacy;no;no;57
+Multiple comorbidities;yes;yes;96
+Multiple comorbidities;yes;no;131
+Multiple comorbidities;no;yes;1
+Multiple comorbidities;no;no;31
+Cardiovascular disease;yes;yes;41
+Cardiovascular disease;yes;no;36
+Cardiovascular disease;no;yes;56
+Cardiovascular disease;no;no;126
+Diabetes mellitus;yes;yes;52
+Diabetes mellitus;yes;no;64
+Diabetes mellitus;no;yes;45
+Diabetes mellitus;no;no;98
+Hypertension;yes;yes;89
+Hypertension;yes;no;88
+Hypertension;no;yes;8
+Hypertension;no;no;74
+Renal impairment;yes;yes;21
+Renal impairment;yes;no;26
+Renal impairment;no;yes;76
+Renal impairment;no;no;136
